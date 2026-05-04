@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Food Store</title>
+        <link rel="stylesheet" href="/src/style.css">
+    </head>
+
+    <body class="layout-with-sidebar">
+
+        <header>
+
+            <h1>FOOD STORE</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Catálogo</a></li>
+                    <li><a id="go-cart">Carrito</a></li>
+                    <li><a id="logout">Cerrar sesión</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <aside>
+            <h2>Categorías</h2>
+
+            <ul id="lista-categorias"></ul>
+        </aside>
+
+        <main>
+
+            <form class="buscador">
+                <label for="buscarProducto">Buscador: </label>
+                <input id="buscarProducto" type="text" placeholder="Ej: Hamburguesa" name="buscarProducto">
+            </form>
+
+
+            <section id="contenedor-productos"></section>
+
+        </main>
+
+        <footer>
+
+            <p>Contacto: <a href="mailto:info@foodstore.com">info@foodstore.com</a></p>
+            <p>© 2026 Food Store. Todos los derechos reservados</p>
+
+        </footer>
+
+        <script type="module" src="./home.ts"></script>
+
+    </body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro</title>
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+    <body class="login_body">
+
+        <h1 class="login_h2">Registro de usuario</h1>
+
+        <form id="registerForm" class="auth_container">
+            <div>
+                <label>Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div>
+                <label>Password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div>
+                <label>Rol</label>
+                <select id="rol" required>
+                    <option value="" disabled selected>Seleccione un rol</option>
+                    <option value="client">Cliente</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+
+            <button type="submit" class="login-form-btn">Registrarse</button>
+
+            <p class="login_registro-link">¿Ya tenés cuenta?
+                <a id="go-login">Iniciar sesión</a>
+            </p>
+
+        </form>
+
+        <script type="module" src="./registro.ts"></script>
+
+    </body>
+</html>
